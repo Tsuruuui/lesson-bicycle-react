@@ -1,0 +1,143 @@
+.card {
+    background-color: var(--card-bg-color);
+    backdrop-filter: blur(8px);
+    padding: 24px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 -1px 6px rgba(255, 255, 255, 0.2);
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.choice-hours {
+    color: var(--small-text);
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.counter-btn {
+    background-color: var(--primary-color);
+    color: var(--main-text);
+    font-weight: 700;
+    font-size: 1.4rem;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--primary-color);
+    cursor: pointer;
+}
+
+.counter-btn:disabled {
+    background-color: #4a5258;
+    border-color: #4a5258;
+    color: #8c969e;
+    cursor: default;
+}
+
+.counter-value {
+    font-weight: 700;
+    font-size: 1.5rem;
+    min-width: 30px;
+}
+
+.sale {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid color-mix(in srgb, var(--bright-primary) 40%, transparent);
+    border-radius: 8px;
+    background-color: color-mix(in srgb, var(--primary-color) 12%, transparent);
+}
+
+.sale-title {
+    margin-bottom: 8px;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.sale-percent {
+    color: var(--bright-primary);
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+.helmet-choice {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.helmet-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#helmet {
+    cursor: pointer;
+    accent-color: var(--primary-color);
+    width: 20px;
+    height: 20px;
+}
+
+.small-text {
+    font-size: 0.85rem;
+    color: var(--small-text);
+}
+
+.total-price {
+    width: 100%;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+    font-size: 1.2rem;
+}
+
+#total-price {
+    color: var(--bright-primary);
+    font-size: 1.4rem;
+}
+
+#reset {
+    width: 100%;
+    padding: 12px 24px;
+    background-color: transparent;
+    color: var(--small-text);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#reset:hover {
+    color: var(--main-text);
+    border-color: var(--main-text);
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+
+@media (min-width: 768px) {
+    .card {
+        padding: 36px;
+        gap: 28px;
+    }
+}

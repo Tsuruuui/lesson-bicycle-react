@@ -1,0 +1,48 @@
+:root {
+    --primary-color: #60a649;
+    --bright-primary: #86da6a;
+    --main-bg-color: rgb(19 19 19 / 0.96);
+    --card-bg-color: rgb(30 30 30 / 0.15);
+    --border-color: rgb(255 255 255 / 0.23);
+    --main-text: #f3f3f3;
+    --small-text: rgb(255 255 255 / 0.45);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    background: linear-gradient(rgb(35 35 35 / 0.69), var(--main-bg-color)), url(img/bg-img.jpg);
+    background-size: cover;
+    background-position: center;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 1rem;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--main-text);
+}
+
+.container {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 24px
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 18px;
+    }
+
+    .container {
+        max-width: 500px;
+    }
+}
